@@ -1,5 +1,5 @@
 We are following standard **Android Code Style** guidelines 
-- [Android code Style](https://github.com/android/platform_development/blob/master/ide/intellij/codestyles/AndroidStyle.xml) 
+- [Android code Style](https://github.com/therajanmaurya/android-client-2.0/blob/master/AndroidStyle.xml) 
 
 Here are steps to import the guidelines in the android studio.
 - Copy the AndroidStype.xml 
