@@ -1,1 +1,1 @@
-Welcome to the android-client-2.0 wiki!
+Welcome to the Android-client of the Fineract-CN wiki!
