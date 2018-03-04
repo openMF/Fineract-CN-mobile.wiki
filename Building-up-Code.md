@@ -17,7 +17,7 @@ By using
 **4. Click on 'Open an existing Android Studio project'**
 [[images/open_existing_project.png]]
 
-**5. Browse to the directory where you cloned aself-service-app repo and Click OK**
+**5. Browse to the directory where you cloned Fineract-CN-mobile repo and Click OK**
 [[images/browse_project.png]]
 
 **6. Let Android studio Import the project and Perform Gradle Initialisation, if any Error due to VCS Pops Up, click on Ignore Option**
