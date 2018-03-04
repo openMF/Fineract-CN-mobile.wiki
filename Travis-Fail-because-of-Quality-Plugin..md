@@ -9,19 +9,19 @@ If your Travis is failing, then look the details message of the Travis build, an
 1.
 CheckStyle Fail
 If your Travis is failing due to **check style**. Please look the 
-`{Home Directory where you have cloned the source code}/self-service-app/app/build/reports/checkstyle/checkstyle.html`
+`{Home Directory where you have cloned the source code}/Fineract-CN-mobile/app/build/reports/checkstyle/checkstyle.html`
 
 And Open the checkstyle.html in the browser and look the issue and solve them. 
 
 2.
 If your Travis is failing due to **PMD Rules**. Please look the 
-`{Home Directory where you have cloned the source code}/self-service-app/app/build/reports/pmd/pmd.html`
+`{Home Directory where you have cloned the source code}/Fineract-CN-mobile/app/build/reports/pmd/pmd.html`
 
 And Open the pmd.html in the browser and look the issue and solve them.
 
 3. 
 If your Travis is failing due to **FindBugs Rules**. Please look the 
-`{Home Directory where you have cloned the source code}/self-service-app/app/build/reports/findbugs/findbugs.html`
+`{Home Directory where you have cloned the source code}/Fineract-CN-mobile/app/build/reports/findbugs/findbugs.html`
 
 And Open the findbugs.html in the browser and look the issue and solve them.
 
